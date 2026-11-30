@@ -46,7 +46,7 @@ makePCA(
 
 \item{fmtPlot}{Format for the image file, "png" or "pdf" (static plot); or "html" (interactive). If none specified image will pop up in R session. Default = ""}
 
-\item{interactive}{Creates a PCA plot that shows the label of each point as you hover over it. Must be TRUE to be saved as html. Can also show plot in session. Default = FALSE}
+\item{interactive}{Creates a PCA plot that shows the label and metadata of each point as you hover over it. Must be TRUE to be saved as html. Can also show plot in session. Default = FALSE}
 
 \item{wid}{Plot parameter: width of the device (in inches). Default = 8}
 
